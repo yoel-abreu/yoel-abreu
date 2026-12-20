@@ -3,9 +3,9 @@
 **Full Stack Developer | Python · C# / .NET**
 📍 Havana, Cuba · 📧 [yoelabreu84@gmail.com] · 💼 [LinkedIn](https://www.linkedin.com/in/yoel-abreu-lee-abbab2124/)
 
-## 🧑‍💻 About me
+## 🧑‍💻 About me (using GitHub)
 
-I am a software developer with 2 years of hands-on experience in C# and .NET applications, including console tools, Windows services, Windows forms with .NET Framework, and RESTful APIs with ASP .NET Core. Also, with 10 years of hands-on experience in version control with Git, Python scripting for data processing, and Web development using Django and responsive layout with HTML5, CSS3 and JavaScript. Strong background in database design and optimization with PostgreSQL and SQL. I use AI tools in daily software development activities with AI-assisted code generation, refactoring, and documentation. Recognized for strong work ethic, commitment, and dedication to solving tasks with robust, reliable solutions.
+I am a software developer with 2 years of hands-on experience in C# and .NET applications, including console tools, Windows services, Windows forms with .NET Framework, and RESTful APIs with ASP .NET Core. Also, with 5 years of hands-on experience in Python scripting for Web scraping and data processing. Strong background in database design and optimization with PostgreSQL and SQL. I use AI tools in daily software development activities with AI-assisted code generation, refactoring, and documentation. Recognized for strong work ethic, commitment, and dedication to solving tasks with robust, reliable solutions.
 
 ## 💼 Work experience (using GitHub)
 
@@ -24,7 +24,7 @@ contributing to **5 private repositories** owned by the organization:
 > 📌 *The repositories from this company are private and owned by the
 > organization, so the source code is not publicly available.*
 
-## 🛠️ Technologies
+## 🛠️ Technologies (using GitHub)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
